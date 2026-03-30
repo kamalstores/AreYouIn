@@ -9,8 +9,9 @@
     "dev": "node --watch local-server.js"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
+    "cors": "^2.8.5",
     "dotenv": "^16.4.5",
-    "express": "^4.19.2",
-    "cors": "^2.8.5"
+    "express": "^4.19.2"
   }
 }
