@@ -3,97 +3,182 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Brutally Honest Gen Z Dating Expert</title>
+    <title>The Brutal Truth</title>
+    <!-- Modern Typefaces -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@300;400;600;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    
+    <!-- Google tag (gtag.js) - Analytics Dashboard -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YOUR_MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      // REPLACE THIS LINE BELOW WITH YOUR ACTUAL GOOGLE ID LATER
+      gtag('config', 'G-YOUR_MEASUREMENT_ID');
+    </script>
 </head>
-<body>
-    <div class="ambient-background">
-        <div class="blob blob-purple"></div>
-        <div class="blob blob-pink"></div>
+<body class="dark-fluid-theme">
+    <!-- Premium Mesh Gradient Background -->
+    <div class="mesh-background">
+        <div class="blob color-1"></div>
+        <div class="blob color-2"></div>
+        <div class="blob color-3"></div>
+        <div class="noise-overlay"></div>
     </div>
 
-    <div class="container">
-        <header>
-            <h1>The Brutally Honest Dating Expert 💅</h1>
-            <p class="subtitle">Because your friends are lying to you. Let's spill the tea.</p>
+    <div class="app-wrapper">
+        <!-- Hero Header -->
+        <header class="app-header animate-in delay-1">
+            <h1 class="hero-title">The Brutal Truth</h1>
+            <p class="hero-subtitle">Stop being delulu and accept the reality.</p>
         </header>
 
-        <div class="security-banner">
-            <span class="warning-icon">🚨</span>
-            <p><strong>Keep it safe, fam:</strong> DO NOT drop any real names, phone numbers, addresses, or finsta handles. Keep it anonymous.</p>
+        <!-- Privacy Notice -->
+        <div class="privacy-badge animate-in delay-2">
+            <div class="badge-icon">🔒</div>
+            <div class="badge-text"><strong>100% Anonymous</strong><strong>. </strong><strong>Don't drop real names or phone number.</strong> </div>
         </div>
 
-        <main class="glass-card">
-            <form id="datingForm">
-                <div class="form-group config-group">
-                    <label for="apiKey">Gemini API Key 🔑</label>
-                    <input type="password" id="apiKey" name="apiKey" placeholder="Google AI Studio Key (Required to power the AI)" required>
+        <!-- Premium Glass Input Interface -->
+        <main class="glass-surface ui-layer animate-in delay-3">
+            <form id="datingForm" class="modern-form">
+                
+                <div style="display: flex; gap: 1rem; margin-bottom: 1.8rem;">
+                    <div class="input-stack" style="margin-bottom: 0; flex: 1;">
+                        <label for="userAge">Your Age</label>
+                        <input type="number" id="userAge" name="userAge" class="sleek-input" placeholder="e.g. 21" required min="10" max="99">
+                    </div>
+                    
+                    <div class="input-stack" style="margin-bottom: 0; flex: 1;">
+                        <label for="theirGender">Their Gender</label>
+                        <select id="theirGender" name="theirGender" class="sleek-input" required>
+                            <option value="Guy">Mumma's Boy</option>
+                            <option value="Girl">Daddy's Princess</option>
+                        </select>
+                    </div>
                 </div>
 
-                <div class="form-group">
-                    <label for="userAge">Your Age</label>
-                    <input type="number" id="userAge" name="userAge" placeholder="e.g. 21" required>
+                <div class="input-stack">
+                    <label for="contextSummary">The Situation / Chat Summary</label>
+                    <textarea id="contextSummary" name="contextSummary" class="sleek-input textarea-tall" placeholder="e.g. Takes 14 hours to reply but watched my story in 2 mins..."></textarea>
                 </div>
 
-                <div class="form-group">
-                    <label for="screenshotUpload">Upload Receipts (Screenshots) 📸</label>
-                    <input type="file" id="screenshotUpload" name="screenshotUpload" accept="image/*" multiple>
-                    <p class="file-hint">Optional, but highly recommended so the AI can read their exact texts.</p>
+                <div class="input-stack file-drop-zone">
+                    <label for="screenshotUpload">Drop the Receipts</label>
+                    <input type="file" id="screenshotUpload" name="screenshotUpload" class="custom-file-input" accept="image/*" multiple>
                 </div>
 
-                <div class="form-group">
-                    <label for="contextSummary">Context / Chat Summary</label>
-                    <textarea id="contextSummary" name="contextSummary" placeholder="e.g. He takes 14 hours to reply, but when he does, he calls me 'baby' and says we should hang out soon, but never makes actual plans..." required rows="4"></textarea>
-                </div>
-
-                <button type="submit" id="submitBtn">
-                    <span class="btn-text">Spill the Tea ☕</span>
-                    <span class="btn-loader loader-hidden">Reading receipts... 👀</span>
+                <button type="submit" id="submitBtn" class="premium-button mt-4">
+                    <span class="btn-text">Roast My Delusion 💀</span>
+                    <span class="btn-loader">Judging your life choices... ☕</span>
+                    <div class="btn-shimmer"></div>
                 </button>
             </form>
-            <div id="errorBox" class="error-hidden"></div>
+            
+            <div id="errorBox" class="error-hidden error-alert"></div>
         </main>
 
-        <section id="resultsSection" class="results-container hidden">
-            <h2 class="results-title">The Verdict 🔮</h2>
+        <!-- Dynamic Results Dashboard -->
+        <section id="resultsSection" class="results-dashboard hidden">
+            <h2 class="verdict-title fade-in">The Verdict 🔮</h2>
             
-            <!-- Standard Results (Age 14 - 40) -->
+            <!-- Standard Results Display -->
             <div id="standardResults">
-                <div class="result-card fade-in delay-1" id="roastCard">
-                    <h3>1. The Roast 🔥</h3>
-                    <p id="roastText"></p>
-                </div>
+                <div class="verdict-grid">
+                    
+                    <!-- Diagnosis Pill (Spans Full Width Top) -->
+                    <div class="result-panel diagnosis-panel fade-in delay-1" id="statusCard">
+                        <div class="panel-header">Dignity Audit</div>
+                        <div class="diagnosis-badge-container">
+                            <span class="diagnosis-badge-text" id="statusReportText">STATUS</span>
+                            <span class="glowing-pill" id="toxicTaxonomyTerm">UNKNOWN</span>
+                        </div>
+                        <div class="ick-meter-container">
+                            <span class="ick-label">Ick Meter: </span>
+                            <span class="ick-score" id="ickMeterScore">?</span><span class="ick-max">/10</span>
+                        </div>
+                    </div>
 
-                <div class="result-card fade-in delay-2 flex-card" id="diagnosisCard">
-                    <h3>2. The Diagnosis 🩺</h3>
-                    <p>Status: You are being <span class="diagnosis-badge" id="diagnosisTerm"></span></p>
-                </div>
+                    <!-- Vibe Check (NEW) -->
+                    <div class="result-panel full-width-panel fade-in delay-2" id="vibeCard">
+                        <div class="panel-header text-cyan">📊 Vibe Check</div>
+                        <div class="vibe-bars-container">
+                            <div class="vibe-item">
+                                <div class="vibe-label">
+                                    <span>Delusion Level</span>
+                                    <span id="delusionVal">0%</span>
+                                </div>
+                                <div class="vibe-track"><div class="vibe-fill fill-pink" id="delusionBar"></div></div>
+                            </div>
+                            <div class="vibe-item">
+                                <div class="vibe-label">
+                                    <span>Red Flag Blindness</span>
+                                    <span id="blindnessVal">0%</span>
+                                </div>
+                                <div class="vibe-track"><div class="vibe-fill fill-purple" id="blindnessBar"></div></div>
+                            </div>
+                            <div class="vibe-item">
+                                <div class="vibe-label">
+                                    <span>Self Respect</span>
+                                    <span id="respectVal">0%</span>
+                                </div>
+                                <div class="vibe-track"><div class="vibe-fill fill-cyan" id="respectBar"></div></div>
+                            </div>
+                        </div>
+                    </div>
 
-                <div class="result-card fade-in delay-3" id="breakdownCard">
-                    <h3>3. The Breakdown 📉</h3>
-                    <p id="breakdownText"></p>
-                </div>
+                    <!-- Full Width: The Drag -->
+                    <div class="result-panel full-width-panel fade-in delay-3" id="dragCard">
+                        <div class="panel-header text-pink">🔥 The Drag</div>
+                        <ul id="dragList" class="roast-list panel-content"></ul>
+                    </div>
 
-                <div class="result-card fade-in delay-4" id="adviceCard">
-                    <h3>4. Tough Love Advice 🌱</h3>
-                    <p id="adviceText"></p>
+                    <!-- Full Width: Forensic Breakdown -->
+                    <div class="result-panel full-width-panel fade-in delay-4" id="forensicCard">
+                        <div class="panel-header text-purple">📉 Forensic Breakdown</div>
+                        <p id="forensicBreakdownText" class="panel-content"></p>
+                    </div>
+                    <!-- Full Width: Future Prediction (NEW) -->
+                    <div class="result-panel full-width-panel fade-in delay-6" id="predictionCard">
+                        <div class="panel-header" style="color: #bc6ff1;">🔮 Prediction 2027</div>
+                        <h3 id="predictionTitle" class="prediction-title"></h3>
+                        <p id="predictionDesc" class="panel-content highlighted-text" style="color: #e2e2ec;"></p>
+                    </div>
+
+                    <!-- Full Width: The Wake Up Call -->
+                    <div class="result-panel full-width-panel fade-in delay-7" id="wakeUpCard">
+                        <div class="panel-header" style="color: var(--error);">🚨 The Wake Up Call</div>
+                        <p id="wakeUpCallText" class="panel-content highlighted-text"></p>
+                    </div>
+
+                </div>
+                
+                <!-- Action Bar (NEW) -->
+                <div class="action-bar fade-in delay-8">
+                    <button type="button" class="action-btn" id="regenerateBtn">
+                        <span class="icon">🔁</span> Regenerate Roast
+                    </button>
+                    <button type="button" class="action-btn" id="newAuditBtn">
+                        <span class="icon">🏠</span> New Audit
+                    </button>
                 </div>
             </div>
 
             <!-- Out of Bounds Roast (Age < 14 or > 40) -->
             <div id="ageRoastResult" class="hidden">
-                <div class="result-card massive-roast-card fade-in delay-1">
-                    <h3>🚨 AGE CHECK VIOLATION 🚨</h3>
-                    <p id="ageRoastText"></p>
+                <div class="result-panel violation-panel fade-in delay-1">
+                    <div class="violation-header">🚨 AGE CHECK VIOLATION 🚨</div>
+                    <p id="ageRoastText" class="violation-content"></p>
                 </div>
             </div>
-
         </section>
     </div>
 
+    <!-- Scripts -->
     <script src="script.js"></script>
 </body>
 </html>
